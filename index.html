@@ -57,7 +57,8 @@
       }
       else if (operator == '/') {
         if (number2 === 0) {
-          document.getElementById("result").innerHTML = "Cannot devided by zero";
+          document.getElementById("result").innerHTML = "Cannot divide by zero";
+          return;
         }
         else {
           result = number1 / number2;
